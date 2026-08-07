@@ -1,0 +1,6 @@
+@kyokuquiz_backend_HostAddress = http://localhost:5153
+
+GET {{kyokuquiz_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
